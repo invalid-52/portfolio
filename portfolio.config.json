@@ -1,0 +1,82 @@
+{
+  "identity": {
+    "name": "Rohit Hanuman Sai Puttagunta",
+    "roleTitle": "AI & Full-Stack Engineer",
+    "domain": "rohithanumansai.me",
+    "location": "Vijayawada, India",
+    "timezone": "Asia/Kolkata"
+  },
+  "about": {
+    "headline": "AI, data science, and full-stack systems.",
+    "intro": "B.Tech CSE (Data Science) undergraduate at PVPSIT (2024–2028) building applied ML, cloud observability, and full-stack web platforms.",
+    "bio": [
+      "I'm Rohit Hanuman Sai Puttagunta, a Computer Science & Engineering (Data Science) undergraduate at Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT), Vijayawada. On LeetCode, I hold a Guardian rating of 2,271 (Top 0.63%, 477 solved including 105 Hard, primarily in Java), alongside a 2-Star CodeChef rating (1,550, 500+ solved) and Diamond SmartCoder certification.",
+      "I have completed internships across Infosys Springboard (AI Intern), IBM SkillsBuild / CSRBOX (AI Strategy & Business Intelligence), and EduSkills / AICTE (Data Engineering, AWS Cloud Engineer, Google Android Developer), and have been selected for a 6-month IonCure Research Internship. On campus, I serve as a PVPSIT Student Council Member and previously served as Social Media Coordinator for the Institution's Innovation Council (IIC).",
+      "I hold 110+ verified credentials—including Microsoft Certified: Fabric Data Engineer Associate (DP-700), SQL AI Developer Associate (DP-800), AWS Cloud Practitioner, Redis Certified Associate Cloud Operator, and Databricks Fundamentals—and authored research proposals including E²-STIF, NaviSense360 + SwarmHeal, AURA-FRIDGE Ω, and ECHO-SHIELD (Adobe University Hackathon 2026 Round 2 shortlist)."
+    ],
+    "availability": "B.Tech CSE (Data Science) @ PVPSIT • Selected: IonCure Research Intern",
+    "contactLabel": "Email",
+    "contactValue": "rohithanumansaip@gmail.com",
+    "links": [
+      ["GitHub", "https://github.com/invalid-52"],
+      ["LinkedIn", "https://www.linkedin.com/in/rohit-hanuman-sai"],
+      ["LeetCode", "https://leetcode.com/u/rohithanumansairam/"],
+      ["Credly", "https://www.credly.com/users/rohit-hanuman-sai-puttagunta"],
+      ["Website", "https://rohithanumansai.me"]
+    ],
+    "scope": ["Full-Stack", "Applied ML", "Cloud & DevOps", "DSA / Java"],
+    "blocks": [
+      ["Stack", ["Python", "Java (DSA)", "JavaScript", "Node.js & Express", "React 19", "MongoDB Atlas", "Flask & OpenCV", "Docker & Prometheus", "AWS & GCP"]],
+      ["Internships", ["Infosys Springboard — AI Intern", "IBM SkillsBuild — AI Strategy & BI", "EduSkills / AICTE — Data Engineering", "EduSkills / AICTE — AWS Cloud Engineer", "EduSkills / AICTE — Android Developer", "IonCure — Research Intern (Selected)"]],
+      ["Competitive & Awards", ["LeetCode Guardian (2,271 • Top 0.63%)", "CodeChef 2-Star (1,550 • 500+ Solved)", "SmartInterviews Diamond SmartCoder", "1st Place — Frontend Hackathon (Sep 2026)", "3rd Place — GenAI Hackathon (Sep 2026)", "1st Place — AI Games Creation (2025)", "Adobe Hackathon 2026 Round 2 Shortlist"]],
+      ["Certifications (110+)", ["Microsoft Fabric Data Engineer (DP-700)", "Microsoft SQL AI Developer (DP-800)", "AWS Cloud Practitioner", "Redis Associate Cloud Operator", "Databricks Fundamentals", "GitHub Copilot & Google Analytics", "GCP Cybersecurity & Data Analytics", "Stanford & DeepLearning.AI ML"]],
+      ["Research & Leadership", ["E²-STIF (Wildfire Pre-Ignition)", "NaviSense360 + SwarmHeal", "AURA-FRIDGE Ω & ECHO-SHIELD", "Student Council Member, PVPSIT", "IIC Social Media Coordinator", "AI Workshop (40+ Govt. Teachers)"]]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "btq",
+      "title": "WayMate",
+      "kind": "Full-Stack • 2026",
+      "headline": "Smart campus mobility & ride-sharing platform.",
+      "desc": "Linked to 1st Place at Frontend Hackathon (Sep 2026). Built with a React 19 + Vite frontend and an Express 5 REST API (12 routes) on MongoDB Atlas with Mongoose, bcrypt + JWT auth, Brevo 6-digit email verification, Helmet, and rate limiting on Vercel.",
+      "role": "Backend & Auth Lead",
+      "tags": ["Node.js", "Express 5", "MongoDB", "React 19"],
+      "captions": ["Platform", "Auth & API"],
+      "url": "https://waymate-wheat.vercel.app/"
+    },
+    {
+      "slot": "shield-tower",
+      "title": "AI MoodMate",
+      "kind": "Applied ML • 2026",
+      "headline": "Real-time emotion detection & music recommendation.",
+      "desc": "Built during Infosys Springboard 6.0 AI Internship. Uses a CNN trained on FER2013 (35,000+ images, 7 classes, ~85% validation accuracy), OpenCV inference, a Flask REST API, and Spotify recommendations with <2s end-to-end response.",
+      "role": "AI Intern & Developer",
+      "tags": ["Python", "CNN / FER2013", "Flask", "Spotify API"],
+      "captions": ["Inference", "Spotify Sync"],
+      "url": "https://invalid-52.github.io/emotion-ai/"
+    },
+    {
+      "slot": "bynar",
+      "title": "NEXUS",
+      "kind": "Cloud / DevOps • 2026",
+      "headline": "Cloud intelligence & container observability stack.",
+      "desc": "Containerized cloud monitoring and cost-intelligence platform integrating Docker, Prometheus, Node Exporter, Grafana, and OpenCost on Google Cloud Platform.",
+      "role": "Creator",
+      "tags": ["Docker", "Prometheus", "Grafana", "GCP"],
+      "captions": ["Metrics", "OpenCost"],
+      "url": "https://invalid-52.github.io/cloud-intelligence-platform/"
+    },
+    {
+      "slot": "map",
+      "title": "AXIOM OS",
+      "kind": "Analytics UI • 2026",
+      "headline": "6-module enterprise intelligence dashboard.",
+      "desc": "Interactive multi-module analytics suite built with ES6 JavaScript and Chart.js covering Executive, Sales, Marketing, Financial, Operations & Supply Chain, and Customer Support views using simulated datasets.",
+      "role": "Creator",
+      "tags": ["JavaScript", "Chart.js", "HTML / CSS"],
+      "captions": ["Executive", "Operations"],
+      "url": "https://invalid-52.github.io/axiom-enterprise-dashboard/"
+    }
+  ]
+}
